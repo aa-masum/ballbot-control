@@ -3,9 +3,9 @@
 Control of a ball-balancing robot (ballbot) in one plane (x–z). A cascade **PID**, an **LQR** and an **MPC** are compared
 under torque saturation, sensor noise, delay and parameter uncertainty. Everything is MATLAB.
 
-![Animation: PID vs LQR vs MPC moving the ball 1 m](results/ballbot_tracking.gif)
+![Animation: PID vs LQR vs MPC moving the ball 1 m](ballbot_tracking.gif)
 
-*The three controllers move the ball 1 m with torque ≤ 6 N·m and tilt ≲ 10°. (Regenerate with `MAKE_GIF = true` in `matlab/ballbot_step1.m`.)*
+*The three controllers move the ball 1 m with torque ≤ 6 N·m and tilt ≲ 10°. (Regenerate with `MAKE_GIF = true` in `ballbot_step1.m`.)*
 
 ## Model
 Euler–Lagrange model with state `X = [ψ, φ, ψ̇, φ̇]` (ball angle, body tilt and their rates) and input `τ` (omniwheel torque):
@@ -74,9 +74,7 @@ Open a script and press Run. `ballbot_robust.m` and `ballbot_step1.m` run many s
 model and algorithms. The tracking and Monte Carlo numbers above come from that independent implementation; `ballbot_step1.m` should reproduce them
 up to random-number differences, but this has not yet been confirmed in MATLAB.
 
-## Credits
-Inspired by a LinkedIn post on ballbot control with PID, LQR and MPC in MATLAB by Muhammad M. This repository is an independent implementation;
-the numbers here are from my own simulations and are not taken from that post.
+
 
 ## License
 MIT
