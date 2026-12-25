@@ -34,7 +34,7 @@ MPC ψ-weight ∈ {1…300}, tilt weight ∈ {1000, 3000}, R = 1. The grids are 
 **1. Disturbance rejection (9 N·s and 9.9 N·s pushes, 5° initial tilt).** PID, LQR and MPC are practically equal.
 The largest survivable push is the same for all three (10 N·s) and is set by the ±6 N·m torque limit, not by the controller.
 
-![tuned comparison](results/ballbot_tuned_comparison.png)
+![tuned comparison](ballbot_tuned_comparison.png)
 
 **2. Tracking a 1 m step with a ~10° tilt limit.**
 
@@ -47,13 +47,13 @@ The largest survivable push is the same for all three (10 N·s) and is set by th
 With ±20% random parameter uncertainty (30 runs, controllers designed on the nominal model):
 PID 97% success / 4.21 s settling, LQR 100% / 2.92 s, MPC 100% / 2.07 s.
 
-![tracking](results/ballbot_tracking.png)
+![tracking](ballbot_tracking.png)
 
 **3. Sensor noise and delay (no pushes).** All three stay balanced up to 20 ms measurement delay and 3× the base noise level;
 none survives 60 ms. Near the limit (40 ms) MPC produces much less torque chatter.
 Success-rate differences there come from only 5 random seeds and are not statistically solid.
 
-![robustness](results/ballbot_robustness.png)
+![robustness](ballbot_robustness.png)
 
 ## Limitations
 - Simulation only; planar model; assumed friction; no omniwheel slip or contact model.
