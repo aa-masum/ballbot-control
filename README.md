@@ -75,7 +75,8 @@ model and algorithms. The tracking and Monte Carlo numbers above come from that 
 up to random-number differences, but this has not yet been confirmed in MATLAB.
 
 ## Credits
-
+Inspired by a LinkedIn post on ballbot control with PID, LQR and MPC in MATLAB by Muhammad M. This repository is an independent implementation;
+the numbers here are from my own simulations and are not taken from that post.
 
 ## License
 MIT
