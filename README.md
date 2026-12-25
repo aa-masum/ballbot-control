@@ -71,9 +71,7 @@ python step1d.py MPC 30 0.2    # Monte Carlo, 30 runs, +-20 %
 python make_gif.py             # regenerates the animation
 ```
 
-## Credits
-Inspired by a LinkedIn post on ballbot control with PID, LQR and MPC in MATLAB by Muhammad M. This repository is an independent implementation;
-the numbers here are from my own simulations and are not taken from that post.
+
 
 ## License
 MIT
